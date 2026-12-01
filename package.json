@@ -25,9 +25,9 @@
         "sanity"
     ],
     "dependencies": {
-        "@navikt/aksel-icons": "^8.23.0",
-        "@navikt/ds-css": "^8.23.0",
-        "@navikt/ds-tailwind": "^8.23.0",
+        "@navikt/aksel-icons": "^8.23.1",
+        "@navikt/ds-css": "^8.23.1",
+        "@navikt/ds-tailwind": "^8.23.1",
         "@sanity/ui": "^4.4.12",
         "@sanity/vision": "^6.24.0",
         "@tailwindcss/postcss": "^4.3.5",
@@ -43,8 +43,8 @@
     "devDependencies": {
         "@types/node": "^24.19.2",
         "@types/react": "^19.3.0",
-        "oxfmt": "^0.79.0",
-        "oxlint": "^1.94.0",
+        "oxfmt": "^0.80.0",
+        "oxlint": "^1.95.0",
         "typescript": "^7.0.2"
     }
 }
